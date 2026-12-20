@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Change the project license from MIT to [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
+
 ## 0.0.101 — 2026-10-21
 
 - Prepare the source tree for public release under the MIT License.

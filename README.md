@@ -56,4 +56,4 @@ STM/Nanonis is the primary supported instrument path. Fake-backed tests cover so
 
 ## License
 
-SPiRE is released under the [MIT License](LICENSE).
+SPiRE is distributed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
